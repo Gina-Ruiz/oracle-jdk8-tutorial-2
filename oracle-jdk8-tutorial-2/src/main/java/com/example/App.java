@@ -625,7 +625,38 @@ public class App {
 			if (m !=null)
 		
 		System.out.println(m);
+		
+		/* Sentencia while:
+		 * 
+		 *  Las sentencias for clasica y for mejorada se utilizan cuando se sabe,
+		 *  a priori, la cantidad de veces que se va a ejecutar un bloque de 
+		 *  instrucciones. 
+		 *  
+		 *   Mientras que la sentencia while se utiliza cuando no se sabe, a priori, 
+		 *   la cantidad de veces que se va a ejecutar un bloque de instrucciones y
+		 *   ademas, cuando no se requiere ejecutar el bloque de instrucciones ni 
+		 *   una sola vez aunque ya no se cumpla la condicion*/
+		
+		//ejemplo sencillo para comprender la sintaxis de las sentencia while
+		
+		int z = 10;
+		int counterr = 0;
+		while (z >= 0 ) {
+			
+			System.out.println("el valor de la variable z es: " + z);
+			z--; // z = z -1
+			counterr++;
+			
+			System.out.println("El correspondiente a la sentencia while " 
+			+ "a la sentencia while" 
+					+ ", se ha ejecutado "+ counterr + " veces ");
+			
+			System.out.println("el valor final de z es : " + z);
+		}
+		
 	}
+	
+	
 	
 	// Metodo de instancia, es decir, sin el modificador static,
 	// que recibe un tipo enum y devuelve un String
