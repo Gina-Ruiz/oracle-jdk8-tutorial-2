@@ -639,7 +639,7 @@ public class App {
 		
 		//ejemplo sencillo para comprender la sintaxis de las sentencia while
 		
-		int z = 10;
+		int z = -1;
 		int counterr = 0;
 		while (z >= 0 ) {
 			
@@ -647,7 +647,7 @@ public class App {
 			z--; // z = z -1
 			counterr++;
 			
-			System.out.println("El correspondiente a la sentencia while " 
+			System.out.println("El bloque corresponiente  a la sentencia while " 
 			+ "a la sentencia while" 
 					+ ", se ha ejecutado "+ counterr + " veces ");
 			
